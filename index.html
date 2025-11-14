@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人网站</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">首页</a></li>
+                <li><a href="#about">关于我</a></li>
+                <li><a href="#projects">项目</a></li>
+                <li><a href="#contact">联系我</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <h1>欢迎来到我的网站</h1>
+                <p>这是我的第一个GitHub Pages网站</p>
+                <button id="cta-button">了解更多</button>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2>关于我</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>你好！我是初学者，正在学习如何使用GitHub Pages创建网站。</p>
+                        <p>这个网站是我使用GitHub Desktop部署的第一个项目。</p>
+                    </div>
+                    <div class="skills">
+                        <h3>技能</h3>
+                        <ul>
+                            <li>HTML/CSS</li>
+                            <li>JavaScript</li>
+                            <li>Git & GitHub</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2>我的项目</h2>
+                <div class="project-grid">
+                    <div class="project-card">
+                        <h3>第一个网站</h3>
+                        <p>使用HTML和CSS创建的响应式网站</p>
+                    </div>
+                    <div class="project-card">
+                        <h3>JavaScript应用</h3>
+                        <p>使用JavaScript创建的交互式应用</p>
+                    </div>
+                    <div class="project-card">
+                        <h3>GitHub Pages项目</h3>
+                        <p>使用GitHub Pages部署的静态网站</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>联系我</h2>
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="name">姓名:</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">邮箱:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">留言:</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit">发送</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 我的个人网站. 使用GitHub Pages创建.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
